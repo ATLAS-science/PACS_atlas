@@ -1,0 +1,17 @@
+# PACS 2000 (1st PACS), held with ASPLOS 2000
+# source: https://doi.org/10.1007/3-540-44572-2; https://dblp.org/db/conf/pacs/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi} [organizer]; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg} [organizer]
+@session Papers | 
+System-Level Design Methods for Low-Energy Architectures Containing Variable Voltage Processors | Flavius Gruian {Flavius Gruian Dblpgdxgfhh}
+Ramp Up/Down Functional Unit to Reduce Step Power | Zhenyu Tang {Zhenyu Tang Dblphcxeedb}; Norman Chang {Norman Chang Dblpdixddfa}; Shen Lin {Shen Lin Dblphcxfjbb}; Weize Xie {Weize Xie Dblpfgxgjce}; O. Sam Nakagawa {O. Sam Nakagawa Dblpcgxcbig}; Lei He {Lei He Dblphfxfghdyb}
+An Adaptive Issue Queue for Reduced Power at High Performance | Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}; Stanley Schuster {Stanley Schuster Dblpfjxcghc}; David M. Brooks {David M. Brooks Dblpdaxbdf}; Pradip Bose {Pradip Bose Dblpcbxegbc}; Peter W. Cook {Peter W. Cook Dblpbbxfibe}; David H. Albonesi {David H. Albonesi Dblpeexbgej}
+Dynamic Memory Oriented Transformations in the MPEG4 IM1-Player on a Low Power Platform | Paul Marchal {Paul Marchal Dblpgdxbhgh}; Chun Wong {Chun Wong Dblpifxdhhg}; Aggeliki S. Prayati {Aggeliki S. Prayati Dblphbxgd}; Nathalie Cossement {Nathalie Cossement Dblpgbxejee}; Francky Catthoor {Francky Catthoor Dblpgbxddac}; Rudy Lauwereins {Rudy Lauwereins Dblpffxfhgg}; Diederik Verkest {Diederik Verkest Dblpjdxhgd}; Hugo De Man {Hugo De Man Dblpaexcdhh}
+Exploiting Content Variation and Perception in Power-Aware 3D Graphics Rendering | Jeongseon Euh {Jeongseon Euh Dblpcjxhba}; Wayne P. Burleson {Wayne P. Burleson Dblpbxwaynepburleson}
+Compiler-Directed Dynamic Frequency and Voltage Scheduling | Chung-Hsing Hsu {Chung-Hsing Hsu Dblpaaxdeeb}; Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}; Michael S. Hsiao {Michael S. Hsiao Dblpfgxdcch}
+Cache-Line Decay: A Mechanism to Reduce Cache Leakage Power | Stefanos Kaxiras {Stefanos Kaxiras Dblpkxstefanoskaxiras}; Zhigang Hu {Zhigang Hu Dblpbbxgeig}; Girija J. Narlikar {Girija J. Narlikar Dblpnxgirijajnarlikar}; Rae McLellan {Rae McLellan Dblpccxdebg}
+Dynamically Reconfiguring Processor Resources to Reduce Power Consumption in High-Performance Processors | Roberto Maro {Roberto Maro Dblpijxejja}; Yu Bai {Yu Bai Dblpadxgdcfyb}; R. Iris Bahar {R. Iris Bahar Dblpgixdici}
+TEM2P2EST: A Thermal Enabled Multi-model Power/Performance ESTimator | Ashutosh S. Dhodapkar {Ashutosh S. Dhodapkar Dblpeaxbcae}; Chee How Lim {Chee How Lim Dblpjaxeib}; George Cai {George Cai Dblpdfxcdib}; W. Robert Daasch {W. Robert Daasch Dblpghxece}
+Power-Performance Modeling and Tradeoff Analysis for a High End Microprocessor | David M. Brooks {David M. Brooks Dblpdaxbdf}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; John-David Wellman {John-David Wellman Dblpjaxdhbf}; Pradip Bose {Pradip Bose Dblpcbxegbc}
+A Comparison of Two Architectural Power Models | Soraya Ghiasi {Soraya Ghiasi Dblpaexgcic}; Dirk Grunwald {Dirk Grunwald Dblpgxdirkgrunwald}

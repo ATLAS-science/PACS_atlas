@@ -1,0 +1,64 @@
+# One row per programme item of PACS. Read by tools/import_items.py.
+year	kind	title	people	source
+2000	session	Organizers		https://doi.org/10.1007/3-540-44572-2
+2000	talk	Organizing committee	Babak Falsafi [organizer]#f/BabakFalsafi;T. N. Vijaykumar [organizer]#25/4266	https://doi.org/10.1007/3-540-44572-2
+2000	session	Papers		https://doi.org/10.1007/3-540-44572-2
+2000	paper	System-Level Design Methods for Low-Energy Architectures Containing Variable Voltage Processors	Flavius Gruian#63/6577	https://dblp.org/db/conf/pacs/
+2000	paper	Ramp Up/Down Functional Unit to Reduce Step Power	Zhenyu Tang#72/4431;Norman Chang#38/3350;Shen Lin#72/5911;Weize Xie#56/6924;O. Sam Nakagawa#26/2186;Lei He#75/5673-1	https://dblp.org/db/conf/pacs/
+2000	paper	An Adaptive Issue Queue for Reduced Power at High Performance	Alper Buyuktosunoglu#18/2863;Stanley Schuster#59/2672;David M. Brooks#30/135;Pradip Bose#21/4612;Peter W. Cook#11/5814;David H. Albonesi#44/1649	https://dblp.org/db/conf/pacs/
+2000	paper	Dynamic Memory Oriented Transformations in the MPEG4 IM1-Player on a Low Power Platform	Paul Marchal#63/1767;Chun Wong#85/3776;Aggeliki S. Prayati#71/63;Nathalie Cossement#61/4944;Francky Catthoor#61/3302;Rudy Lauwereins#55/5766;Diederik Verkest#93/763;Hugo De Man#04/2377	https://dblp.org/db/conf/pacs/
+2000	paper	Exploiting Content Variation and Perception in Power-Aware 3D Graphics Rendering	Jeongseon Euh#29/710;Wayne P. Burleson#b/WaynePBurleson	https://dblp.org/db/conf/pacs/
+2000	paper	Compiler-Directed Dynamic Frequency and Voltage Scheduling	Chung-Hsing Hsu#00/3441;Ulrich Kremer#19/6266;Michael S. Hsiao#56/3227	https://dblp.org/db/conf/pacs/
+2000	paper	Cache-Line Decay: A Mechanism to Reduce Cache Leakage Power	Stefanos Kaxiras#k/StefanosKaxiras;Zhigang Hu#11/6486;Girija J. Narlikar#n/GirijaJNarlikar;Rae McLellan#22/3416	https://dblp.org/db/conf/pacs/
+2000	paper	Dynamically Reconfiguring Processor Resources to Reduce Power Consumption in High-Performance Processors	Roberto Maro#89/4990;Yu Bai#03/6325-1;R. Iris Bahar#68/3828	https://dblp.org/db/conf/pacs/
+2000	paper	TEM2P2EST: A Thermal Enabled Multi-model Power/Performance ESTimator	Ashutosh S. Dhodapkar#40/1204;Chee How Lim#90/481;George Cai#35/2381;W. Robert Daasch#67/424	https://dblp.org/db/conf/pacs/
+2000	paper	Power-Performance Modeling and Tradeoff Analysis for a High End Microprocessor	David M. Brooks#30/135;Margaret Martonosi#m/MargaretMartonosi;John-David Wellman#90/3715;Pradip Bose#21/4612	https://dblp.org/db/conf/pacs/
+2000	paper	A Comparison of Two Architectural Power Models	Soraya Ghiasi#04/6282;Dirk Grunwald#g/DirkGrunwald	https://dblp.org/db/conf/pacs/
+2002	session	Organizers		https://doi.org/10.1007/3-540-36612-1
+2002	talk	Organizing committee	Babak Falsafi [organizer]#f/BabakFalsafi;T. N. Vijaykumar [organizer]#25/4266	https://doi.org/10.1007/3-540-36612-1
+2002	session	Papers		https://doi.org/10.1007/3-540-36612-1
+2002	paper	Early-Stage Definition of LPX: A Low Power Issue-Execute Processor	Pradip Bose#21/4612;David M. Brooks#30/135;Alper Buyuktosunoglu#18/2863;Peter W. Cook#11/5814;K. Das#72/1030;Philip G. Emma#39/1637;Michael Gschwind#g/MichaelGschwind;Hans M. Jacobson#73/5886;Tejas Karkhanis#14/3171;Prabhakar Kudva#64/571;Stanley Schuster#59/2672;James E. Smith#17/1987-1;Viji Srinivasan#05/6204;Victor V. Zyuban#22/1198;David H. Albonesi#44/1649;Sandhya Dwarkadas#62/1421	https://dblp.org/db/conf/pacs/
+2002	paper	Dynamic Tag-Check Omission: A Low Power Instruction Cache Architecture Exploiting Execution Footprints	Koji Inoue#62/852;Vasily G. Moshnyaga#94/6886;Kazuaki J. Murakami#70/1663	https://dblp.org/db/conf/pacs/
+2002	paper	A Hardware Architecture for Dynamic Performance and Energy Adaptation	Phillip Stanley-Marbell#72/4861;Michael S. Hsiao#56/3227;Ulrich Kremer#19/6266	https://dblp.org/db/conf/pacs/
+2002	paper	Multi-processor Computer System Having Low Power Consumption	C. Michael Olsen#42/4285;L. Alex Morrow#70/6551	https://dblp.org/db/conf/pacs/
+2002	paper	An Integrated Heuristic Approach to Power-Aware Real-Time Scheduling	Pedro Mejía-Alvarez#86/3444;Eugene Levner#56/6482;Daniel Mossé#m/DanielMosse	https://dblp.org/db/conf/pacs/
+2002	paper	Power-Aware Task Motion for Enhancing Dynamic Range of Embedded Systems with Renewable Energy Sources	Jinfeng Liu#62/1684-6;Pai H. Chou#17/1272;Nader Bagherzadeh#27/6919	https://dblp.org/db/conf/pacs/
+2002	paper	A Low-Power Content-Adaptive Texture Mapping Architecture for Real-Time 3D Graphics	Jeongseon Euh#29/710;Jeevan Chittamuru#83/571;Wayne P. Burleson#b/WaynePBurleson	https://dblp.org/db/conf/pacs/
+2002	paper	Energy-Driven Statistical Sampling: Detecting Software Hotspots	Fay Chang#13/6463;Keith I. Farkas#85/4620;Parthasarathy Ranganathan#12/6848	https://dblp.org/db/conf/pacs/
+2002	paper	Modeling of DRAM Power Control Policies Using Deterministic and Stochastic Petri Nets	Xiaobo Fan#64/4044;Carla Schlatter Ellis#e/CSEllis;Alvin R. Lebeck#l/ARLebeck	https://dblp.org/db/conf/pacs/
+2002	paper	SimDVS: An Integrated Simulation Environment for Performance Evaluation of Dynamic Voltage Scaling Algorithms	Dongkun Shin#05/3861;Woonseok Kim#67/6004;Jaekwon Jeon#44/6817;Jihong Kim#74/2683;Sang Lyul Min#34/5109	https://dblp.org/db/conf/pacs/
+2002	paper	Application-Supported Device Management for Energy and Performance	Taliver Heath#07/4941;Eduardo Pinheiro#65/6221;Ricardo Bianchini#85/2722	https://dblp.org/db/conf/pacs/
+2002	paper	Energy-Efficient Server Clusters	E. N. Elnozahy#e/ENElnozahy;Michael Kistler#67/1434;Ramakrishnan Rajamony#82/438	https://dblp.org/db/conf/pacs/
+2002	paper	Single Region vs. Multiple Regions: A Comparison of Different Compiler-Directed Dynamic Voltage Scheduling Approaches	Chung-Hsing Hsu#00/3441;Ulrich Kremer#19/6266	https://dblp.org/db/conf/pacs/
+2003	session	Organizers		https://doi.org/10.1007/b105105
+2003	talk	Organizing committee	Babak Falsafi [organizer]#f/BabakFalsafi;T. N. Vijaykumar [organizer]#25/4266	https://doi.org/10.1007/b105105
+2003	session	Papers		https://doi.org/10.1007/b105105
+2003	paper	Runtime Biased Pointer Reuse Analysis and Its Application to Energy Efficiency	Yao Guo#07/6300-1;Saurabh Chheda#88/449;Csaba Andras Moritz#m/CsabaAndrasMoritz	https://dblp.org/db/conf/pacs/
+2003	paper	Inter- rogram Compilation for Disk Energy Reduction	Jerry Hom#13/4607;Ulrich Kremer#19/6266	https://dblp.org/db/conf/pacs/
+2003	paper	Energy Consumption in Mobile Devices: Why Future Systems Need Requirements-Aware Energy Scale-Down	Robert N. Mayo#65/5445;Parthasarathy Ranganathan#12/6848	https://dblp.org/db/conf/pacs/
+2003	paper	Efficient Scratchpad Allocation Algorithms for Energy Constrained Embedded Systems	Manish Verma#24/5650;Lars Wehmeyer#81/3869;Peter Marwedel#m/PeterMarwedel	https://dblp.org/db/conf/pacs/
+2003	paper	Online Prediction of Battery Lifetime for Embedded and Mobile Devices	Ye Wen#54/3642;Richard Wolski#w/RichardWolski;Chandra Krintz#87/1311	https://dblp.org/db/conf/pacs/
+2003	paper	Synchroscalar: Initial Lessons in Power-Aware Design of a Tile-Based Embedded Architecture	John Y. Oliver#57/2820;Ravishankar Rao#17/570;Paul Sultana#98/5325;Jedidiah R. Crandall#c/JRCrandall;Erik Czernikowski#04/5451;Leslie W. Jones IV#54/1248;Dean Copsey#28/6841;Diana Keen#f/DianaFranklin;Venkatesh Akella#a/VenkateshAkella;Frederic T. Chong#c/FTChong	https://dblp.org/db/conf/pacs/
+2003	paper	Heterogeneous Wireless Network Management	Wajahat Qadeer#64/5900;Tajana Simunic Rosing#s/TajanaSimunic;John Ankcorn#34/2948;Venky Krishnan#03/4712;Giovanni De Micheli#d/GDeMicheli	https://dblp.org/db/conf/pacs/
+2003	paper	"Look It Up" or "Do the Math": An Energy, Area, and Timing Analysis of Instruction Reuse and Memoization	Daniel Citron#02/4975;Dror G. Feitelson#f/DGFeitelson	https://dblp.org/db/conf/pacs/
+2003	paper	CPU Packing for Multiprocessor Power Reduction	Soraya Ghiasi#04/6282;Wesley M. Felter#02/7018	https://dblp.org/db/conf/pacs/
+2003	paper	Exploring the Potential of Architecture-Level Power Optimizations	John S. Seng#67/5063;Dean M. Tullsen#t/DeanMTullsen	https://dblp.org/db/conf/pacs/
+2003	paper	Coupled Power and Thermal Simulation with Active Cooling	Weiping Liao#78/4778;Lei He#75/5673-1	https://dblp.org/db/conf/pacs/
+2003	paper	The Synergy Between Power-Aware Memory Systems and Processor Voltage Scaling	Xiaobo Fan#64/4044;Carla Schlatter Ellis#e/CSEllis;Alvin R. Lebeck#l/ARLebeck	https://dblp.org/db/conf/pacs/
+2003	paper	Hot-and-Cold: Using Criticality in the Design of Energy-Efficient Caches	Rajeev Balasubramonian#20/6518;Viji Srinivasan#05/6204;Sandhya Dwarkadas#62/1421;Alper Buyuktosunoglu#18/2863	https://dblp.org/db/conf/pacs/
+2003	paper	PARROT: Power Awareness Through Selective Dynamically Optimized Traces	Roni Rosner#51/5639;Yoav Almog#85/6400;Micha Moffie#90/5737;Naftali Schwartz#59/1507;Avi Mendelson#01/1397	https://dblp.org/db/conf/pacs/
+2004	session	Organizers		https://doi.org/10.1007/11574859
+2004	talk	Organizing committee	Babak Falsafi [organizer]#f/BabakFalsafi;T. N. Vijaykumar [organizer]#25/4266	https://doi.org/10.1007/11574859
+2004	session	Papers		https://doi.org/10.1007/11574859
+2004	paper	An Optimized Front-End Physical Register File with Banking and Writeback Filtering	Miquel Pericàs#29/5335;Rubén González#51/1227-1;Adrián Cristal#41/1128;Alexander V. Veidenbaum#v/AlexanderVVeidenbaum;Mateo Valero#v/MateoValero	https://dblp.org/db/conf/pacs/
+2004	paper	Reducing Delay and Power Consumption of the Wakeup Logic Through Instruction Packing and Tag Memoization	Joseph J. Sharkey#47/3416;Dmitry Ponomarev#p/DmitryVPonomarev;Kanad Ghose#93/4616;Oguz Ergin#48/389	https://dblp.org/db/conf/pacs/
+2004	paper	Bit-Sliced Datapath for Energy-Efficient High Performance Microprocessors	Sumeet Kumar#25/5640;Prateek Pujara#45/6592;Aneesh Aggarwal#72/4182	https://dblp.org/db/conf/pacs/
+2004	paper	Low-Overhead Core Swapping for Thermal Management	Eren Kursun#62/930;Glenn Reinman#92/4071;Suleyman Sair#20/7001;Anahita Shayesteh#40/5388;Timothy Sherwood#23/3778	https://dblp.org/db/conf/pacs/
+2004	paper	Software-Hardware Cooperative Power Management for Main Memory	Hai Huang#51/944-2;Kang G. Shin#s/KangGShin;Charles Lefurgy#37/6803;Karthick Rajamani#71/1431;Tom W. Keller#04/291;Eric Van Hensbergen#91/727;Freeman L. Rawson III#90/3919	https://dblp.org/db/conf/pacs/
+2004	paper	Energy-Aware Data Prefetching for General-Purpose Programs	Yao Guo#07/6300-1;Saurabh Chheda#88/449;Israel Koren#26/6860;C. Mani Krishna#k/CManiKrishna;Csaba Andras Moritz#m/CsabaAndrasMoritz	https://dblp.org/db/conf/pacs/
+2004	paper	Bus Power Estimation and Power-Efficient Bus Arbitration for System-on-a-Chip Embedded Systems	Ke Ning#26/2500;David R. Kaeli#k/DavidRKaeli	https://dblp.org/db/conf/pacs/
+2004	paper	Context-Independent Codes for Off-Chip Interconnects	Kartik Mohanram#31/26;Scott Rixner#44/5161	https://dblp.org/db/conf/pacs/
+2004	paper	Dynamic Processor Throttling for Power Efficient Computations	Masaaki Kondo#75/6674;Hiroshi Nakamura#94/5594	https://dblp.org/db/conf/pacs/
+2004	paper	Effective Dynamic Voltage Scaling Through CPU-Boundedness Detection	Chung-Hsing Hsu#00/3441;Wu-chun Feng#82/6853	https://dblp.org/db/conf/pacs/
+2004	paper	Safe Overprovisioning: Using Power Limits to Increase Aggregate Throughput	Mark E. Femal#11/4004;Vincent W. Freeh#90/829	https://dblp.org/db/conf/pacs/
+2004	paper	Power Consumption Breakdown on a Modern Laptop	Aqeel Mahesri#11/2330;Vibhore Vardhan#89/4717	https://dblp.org/db/conf/pacs/

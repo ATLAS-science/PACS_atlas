@@ -1,0 +1,19 @@
+# PACS 2002 (2nd PACS), held with HPCA 2002
+# source: https://doi.org/10.1007/3-540-36612-1; https://dblp.org/db/conf/pacs/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi} [organizer]; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg} [organizer]
+@session Papers | 
+Early-Stage Definition of LPX: A Low Power Issue-Execute Processor | Pradip Bose {Pradip Bose Dblpcbxegbc}; David M. Brooks {David M. Brooks Dblpdaxbdf}; Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}; Peter W. Cook {Peter W. Cook Dblpbbxfibe}; K. Das {K. Das Dblphcxbada}; Philip G. Emma {Philip G. Emma Dblpdjxbgdh}; Michael Gschwind {Michael Gschwind Dblpgxmichaelgschwind}; Hans M. Jacobson {Hans M. Jacobson Dblphdxfiig}; Tejas Karkhanis {Tejas Karkhanis Dblpbexdbhb}; Prabhakar Kudva {Prabhakar Kudva Dblpgexfhb}; Stanley Schuster {Stanley Schuster Dblpfjxcghc}; James E. Smith {James E. Smith Dblpbhxbjihyb}; Viji Srinivasan {Viji Srinivasan Dblpafxgcae}; Victor V. Zyuban {Victor V. Zyuban Dblpccxbbji}; David H. Albonesi {David H. Albonesi Dblpeexbgej}; Sandhya Dwarkadas {Sandhya Dwarkadas Dblpgcxbecb}
+Dynamic Tag-Check Omission: A Low Power Instruction Cache Architecture Exploiting Execution Footprints | Koji Inoue {Koji Inoue Dblpgcxifc}; Vasily G. Moshnyaga {Vasily G. Moshnyaga Dblpjexgiig}; Kazuaki J. Murakami {Kazuaki J. Murakami Dblphaxbggd}
+A Hardware Architecture for Dynamic Performance and Energy Adaptation | Phillip Stanley-Marbell {Phillip Stanley-Marbell Dblphcxeigb}; Michael S. Hsiao {Michael S. Hsiao Dblpfgxdcch}; Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}
+Multi-processor Computer System Having Low Power Consumption | C. Michael Olsen {C. Michael Olsen Dblpecxecif}; L. Alex Morrow {L. Alex Morrow Dblphaxgffb}
+An Integrated Heuristic Approach to Power-Aware Real-Time Scheduling | Pedro Mejía-Alvarez {Pedro Mejía-Alvarez Dblpigxdeee}; Eugene Levner {Eugene Levner Dblpfgxgeic}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}
+Power-Aware Task Motion for Enhancing Dynamic Range of Embedded Systems with Renewable Energy Sources | Jinfeng Liu {Jinfeng Liu Dblpgcxbgieyg}; Pai H. Chou {Pai H. Chou Dblpbhxbchc}; Nader Bagherzadeh {Nader Bagherzadeh Dblpchxgjbj}
+A Low-Power Content-Adaptive Texture Mapping Architecture for Real-Time 3D Graphics | Jeongseon Euh {Jeongseon Euh Dblpcjxhba}; Jeevan Chittamuru {Jeevan Chittamuru Dblpidxfhb}; Wayne P. Burleson {Wayne P. Burleson Dblpbxwaynepburleson}
+Energy-Driven Statistical Sampling: Detecting Software Hotspots | Fay Chang {Fay Chang Dblpbdxgegd}; Keith I. Farkas {Keith I. Farkas Dblpifxegca}; Parthasarathy Ranganathan {Parthasarathy Ranganathan Dblpbcxgiei}
+Modeling of DRAM Power Control Policies Using Deterministic and Stochastic Petri Nets | Xiaobo Fan {Xiaobo Fan Dblpgexeaee}; Carla Schlatter Ellis {Carla Schlatter Ellis Dblpexcsellis}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}
+SimDVS: An Integrated Simulation Environment for Performance Evaluation of Dynamic Voltage Scaling Algorithms | Dongkun Shin {Dongkun Shin Dblpafxdigb}; Woonseok Kim {Woonseok Kim Dblpghxgaae}; Jaekwon Jeon {Jaekwon Jeon Dblpeexgibh}; Jihong Kim {Jihong Kim Dblphexcgid}; Sang Lyul Min {Sang Lyul Min Dblpdexfbaj}
+Application-Supported Device Management for Energy and Performance | Taliver Heath {Taliver Heath Dblpahxejeb}; Eduardo Pinheiro {Eduardo Pinheiro Dblpgfxgccb}; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}
+Energy-Efficient Server Clusters | E. N. Elnozahy {E. N. Elnozahy Dblpexenelnozahy}; Michael Kistler {Michael Kistler Dblpghxbede}; Ramakrishnan Rajamony {Ramakrishnan Rajamony Dblpicxedi}
+Single Region vs. Multiple Regions: A Comparison of Different Compiler-Directed Dynamic Voltage Scheduling Approaches | Chung-Hsing Hsu {Chung-Hsing Hsu Dblpaaxdeeb}; Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}
