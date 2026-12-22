@@ -1,0 +1,20 @@
+# PACS 2003 (3rd PACS), held with MICRO 2003
+# source: https://doi.org/10.1007/b105105; https://dblp.org/db/conf/pacs/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi} [organizer]; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg} [organizer]
+@session Papers | 
+Runtime Biased Pointer Reuse Analysis and Its Application to Energy Efficiency | Yao Guo {Yao Guo Dblpahxgdaayb}; Saurabh Chheda {Saurabh Chheda Dblpiixeej}; Csaba Andras Moritz {Csaba Andras Moritz Dblpmxcsabaandrasmoritz}
+Inter- rogram Compilation for Disk Energy Reduction | Jerry Hom {Jerry Hom Dblpbdxegah}; Ulrich Kremer {Ulrich Kremer Dblpbjxgcgg}
+Energy Consumption in Mobile Devices: Why Future Systems Need Requirements-Aware Energy Scale-Down | Robert N. Mayo {Robert N. Mayo Dblpgfxfeef}; Parthasarathy Ranganathan {Parthasarathy Ranganathan Dblpbcxgiei}
+Efficient Scratchpad Allocation Algorithms for Energy Constrained Embedded Systems | Manish Verma {Manish Verma Dblpcexfgfa}; Lars Wehmeyer {Lars Wehmeyer Dblpibxdigj}; Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+Online Prediction of Battery Lifetime for Embedded and Mobile Devices | Ye Wen {Ye Wen Dblpfexdgec}; Richard Wolski {Richard Wolski Dblpwxrichardwolski}; Chandra Krintz {Chandra Krintz Dblpihxbdbb}
+Synchroscalar: Initial Lessons in Power-Aware Design of a Tile-Based Embedded Architecture | John Y. Oliver {John Y. Oliver Dblpfhxcica}; Ravishankar Rao {Ravishankar Rao Dblpbhxfha}; Paul Sultana {Paul Sultana Dblpjixfdcf}; Jedidiah R. Crandall {Jedidiah R. Crandall Dblpcxjrcrandall}; Erik Czernikowski {Erik Czernikowski Dblpaexfefb}; Leslie W. Jones IV {Leslie W. Jones IV Dblpfexbcei}; Dean Copsey {Dean Copsey Dblpcixgieb}; Diana Keen {Diana Keen Dblpfxdianafranklin}; Venkatesh Akella {Venkatesh Akella Dblpaxvenkateshakella}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}
+Heterogeneous Wireless Network Management | Wajahat Qadeer {Wajahat Qadeer Dblpgexfjaa}; Tajana Simunic Rosing {Tajana Simunic Rosing Dblpsxtajanasimunic}; John Ankcorn {John Ankcorn Dblpdexcjei}; Venky Krishnan {Venky Krishnan Dblpadxehbc}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Look It Up or "Do the Math": An Energy, Area, and Timing Analysis of Instruction Reuse and Memoization | Daniel Citron {Daniel Citron Dblpacxejhf}; Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}
+CPU Packing for Multiprocessor Power Reduction | Soraya Ghiasi {Soraya Ghiasi Dblpaexgcic}; Wesley M. Felter {Wesley M. Felter Dblpacxhabi}
+Exploring the Potential of Architecture-Level Power Optimizations | John S. Seng {John S. Seng Dblpghxfagd}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}
+Coupled Power and Thermal Simulation with Active Cooling | Weiping Liao {Weiping Liao Dblphixehhi}; Lei He {Lei He Dblphfxfghdyb}
+The Synergy Between Power-Aware Memory Systems and Processor Voltage Scaling | Xiaobo Fan {Xiaobo Fan Dblpgexeaee}; Carla Schlatter Ellis {Carla Schlatter Ellis Dblpexcsellis}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}
+Hot-and-Cold: Using Criticality in the Design of Energy-Efficient Caches | Rajeev Balasubramonian {Rajeev Balasubramonian Dblpcaxgfbi}; Viji Srinivasan {Viji Srinivasan Dblpafxgcae}; Sandhya Dwarkadas {Sandhya Dwarkadas Dblpgcxbecb}; Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}
+PARROT: Power Awareness Through Selective Dynamically Optimized Traces | Roni Rosner {Roni Rosner Dblpfbxfgdj}; Yoav Almog {Yoav Almog Dblpifxgeaa}; Micha Moffie {Micha Moffie Dblpjaxfhdh}; Naftali Schwartz {Naftali Schwartz Dblpfjxbfah}; Avi Mendelson {Avi Mendelson Dblpabxbdjh}

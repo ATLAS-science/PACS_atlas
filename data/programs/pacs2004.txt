@@ -1,0 +1,18 @@
+# PACS 2004 (4th PACS), held with MICRO 2004
+# source: https://doi.org/10.1007/11574859; https://dblp.org/db/conf/pacs/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi} [organizer]; T. N. Vijaykumar {T. N. Vijaykumar Dblpcfxecgg} [organizer]
+@session Papers | 
+An Optimized Front-End Physical Register File with Banking and Writeback Filtering | Miquel Pericàs {Miquel Pericàs Dblpcjxfddf}; Rubén González {Rubén González Dblpfbxbcchyb}; Adrián Cristal {Adrián Cristal Dblpebxbbci}; Alexander V. Veidenbaum {Alexander V. Veidenbaum Dblpvxalexandervveidenbaum}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+Reducing Delay and Power Consumption of the Wakeup Logic Through Instruction Packing and Tag Memoization | Joseph J. Sharkey {Joseph J. Sharkey Dblpehxdebg}; Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}; Kanad Ghose {Kanad Ghose Dblpjdxegbg}; Oguz Ergin {Oguz Ergin Dblpeixdij}
+Bit-Sliced Datapath for Energy-Efficient High Performance Microprocessors | Sumeet Kumar {Sumeet Kumar Dblpcfxfgea}; Prateek Pujara {Prateek Pujara Dblpefxgfjc}; Aneesh Aggarwal {Aneesh Aggarwal Dblphcxebic}
+Low-Overhead Core Swapping for Thermal Management | Eren Kursun {Eren Kursun Dblpgcxjda}; Glenn Reinman {Glenn Reinman Dblpjcxeahb}; Suleyman Sair {Suleyman Sair Dblpcaxhaab}; Anahita Shayesteh {Anahita Shayesteh Dblpeaxfdii}; Timothy Sherwood {Timothy Sherwood Dblpcdxdhhi}
+Software-Hardware Cooperative Power Management for Main Memory | Hai Huang {Hai Huang Dblpfbxjeeyc}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}; Charles Lefurgy {Charles Lefurgy Dblpdhxgiad}; Karthick Rajamani {Karthick Rajamani Dblphbxbedb}; Tom W. Keller {Tom W. Keller Dblpaexcjb}; Eric Van Hensbergen {Eric Van Hensbergen Dblpjbxhch}; Freeman L. Rawson III {Freeman L. Rawson III Dblpjaxdjbj}
+Energy-Aware Data Prefetching for General-Purpose Programs | Yao Guo {Yao Guo Dblpahxgdaayb}; Saurabh Chheda {Saurabh Chheda Dblpiixeej}; Israel Koren {Israel Koren Dblpcgxgiga}; C. Mani Krishna {C. Mani Krishna Dblpkxcmanikrishna}; Csaba Andras Moritz {Csaba Andras Moritz Dblpmxcsabaandrasmoritz}
+Bus Power Estimation and Power-Efficient Bus Arbitration for System-on-a-Chip Embedded Systems | Ke Ning {Ke Ning Dblpcgxcfaa}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+Context-Independent Codes for Off-Chip Interconnects | Kartik Mohanram {Kartik Mohanram Dblpdbxcg}; Scott Rixner {Scott Rixner Dblpeexfbgb}
+Dynamic Processor Throttling for Power Efficient Computations | Masaaki Kondo {Masaaki Kondo Dblphfxgghe}; Hiroshi Nakamura {Hiroshi Nakamura Dblpjexffje}
+Effective Dynamic Voltage Scaling Through CPU-Boundedness Detection | Chung-Hsing Hsu {Chung-Hsing Hsu Dblpaaxdeeb}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}
+Safe Overprovisioning: Using Power Limits to Increase Aggregate Throughput | Mark E. Femal {Mark E. Femal Dblpbbxeaae}; Vincent W. Freeh {Vincent W. Freeh Dblpjaxicj}
+Power Consumption Breakdown on a Modern Laptop | Aqeel Mahesri {Aqeel Mahesri Dblpbbxcdda}; Vibhore Vardhan {Vibhore Vardhan Dblpijxehbh}

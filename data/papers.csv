@@ -1,0 +1,63 @@
+edition,year,kind,title,people,session,track,programme
+1,2000,session,Organizers,,,,pacs2000.txt
+1,2000,talk,Organizing committee,Babak Falsafi (organizer); T. N. Vijaykumar (organizer),Organizers,,pacs2000.txt
+1,2000,session,Papers,,,,pacs2000.txt
+1,2000,paper,System-Level Design Methods for Low-Energy Architectures Containing Variable Voltage Processors,Flavius Gruian,Papers,,pacs2000.txt
+1,2000,paper,Ramp Up/Down Functional Unit to Reduce Step Power,Zhenyu Tang; Norman Chang; Shen Lin; Weize Xie; O. Sam Nakagawa; Lei He,Papers,,pacs2000.txt
+1,2000,paper,An Adaptive Issue Queue for Reduced Power at High Performance,Alper Buyuktosunoglu; Stanley Schuster; David M. Brooks; Pradip Bose; Peter W. Cook; David H. Albonesi,Papers,,pacs2000.txt
+1,2000,paper,Dynamic Memory Oriented Transformations in the MPEG4 IM1-Player on a Low Power Platform,Paul Marchal; Chun Wong; Aggeliki S. Prayati; Nathalie Cossement; Francky Catthoor; Rudy Lauwereins; Diederik Verkest; Hugo De Man,Papers,,pacs2000.txt
+1,2000,paper,Exploiting Content Variation and Perception in Power-Aware 3D Graphics Rendering,Jeongseon Euh; Wayne P. Burleson,Papers,,pacs2000.txt
+1,2000,paper,Compiler-Directed Dynamic Frequency and Voltage Scheduling,Chung-Hsing Hsu; Ulrich Kremer; Michael S. Hsiao,Papers,,pacs2000.txt
+1,2000,paper,Cache-Line Decay: A Mechanism to Reduce Cache Leakage Power,Stefanos Kaxiras; Zhigang Hu; Girija J. Narlikar; Rae McLellan,Papers,,pacs2000.txt
+1,2000,paper,Dynamically Reconfiguring Processor Resources to Reduce Power Consumption in High-Performance Processors,Roberto Maro; Yu Bai; R. Iris Bahar,Papers,,pacs2000.txt
+1,2000,paper,TEM2P2EST: A Thermal Enabled Multi-model Power/Performance ESTimator,Ashutosh S. Dhodapkar; Chee How Lim; George Cai; W. Robert Daasch,Papers,,pacs2000.txt
+1,2000,paper,Power-Performance Modeling and Tradeoff Analysis for a High End Microprocessor,David M. Brooks; Margaret Martonosi; John-David Wellman; Pradip Bose,Papers,,pacs2000.txt
+1,2000,paper,A Comparison of Two Architectural Power Models,Soraya Ghiasi; Dirk Grunwald,Papers,,pacs2000.txt
+2,2002,session,Organizers,,,,pacs2002.txt
+2,2002,talk,Organizing committee,Babak Falsafi (organizer); T. N. Vijaykumar (organizer),Organizers,,pacs2002.txt
+2,2002,session,Papers,,,,pacs2002.txt
+2,2002,paper,Early-Stage Definition of LPX: A Low Power Issue-Execute Processor,Pradip Bose; David M. Brooks; Alper Buyuktosunoglu; Peter W. Cook; K. Das; Philip G. Emma; Michael Gschwind; Hans M. Jacobson; Tejas Karkhanis; Prabhakar Kudva; Stanley Schuster; James E. Smith; Viji Srinivasan; Victor V. Zyuban; David H. Albonesi; Sandhya Dwarkadas,Papers,,pacs2002.txt
+2,2002,paper,Dynamic Tag-Check Omission: A Low Power Instruction Cache Architecture Exploiting Execution Footprints,Koji Inoue; Vasily G. Moshnyaga; Kazuaki J. Murakami,Papers,,pacs2002.txt
+2,2002,paper,A Hardware Architecture for Dynamic Performance and Energy Adaptation,Phillip Stanley-Marbell; Michael S. Hsiao; Ulrich Kremer,Papers,,pacs2002.txt
+2,2002,paper,Multi-processor Computer System Having Low Power Consumption,C. Michael Olsen; L. Alex Morrow,Papers,,pacs2002.txt
+2,2002,paper,An Integrated Heuristic Approach to Power-Aware Real-Time Scheduling,Pedro Mejía-Alvarez; Eugene Levner; Daniel Mossé,Papers,,pacs2002.txt
+2,2002,paper,Power-Aware Task Motion for Enhancing Dynamic Range of Embedded Systems with Renewable Energy Sources,Jinfeng Liu; Pai H. Chou; Nader Bagherzadeh,Papers,,pacs2002.txt
+2,2002,paper,A Low-Power Content-Adaptive Texture Mapping Architecture for Real-Time 3D Graphics,Jeongseon Euh; Jeevan Chittamuru; Wayne P. Burleson,Papers,,pacs2002.txt
+2,2002,paper,Energy-Driven Statistical Sampling: Detecting Software Hotspots,Fay Chang; Keith I. Farkas; Parthasarathy Ranganathan,Papers,,pacs2002.txt
+2,2002,paper,Modeling of DRAM Power Control Policies Using Deterministic and Stochastic Petri Nets,Xiaobo Fan; Carla Schlatter Ellis; Alvin R. Lebeck,Papers,,pacs2002.txt
+2,2002,paper,SimDVS: An Integrated Simulation Environment for Performance Evaluation of Dynamic Voltage Scaling Algorithms,Dongkun Shin; Woonseok Kim; Jaekwon Jeon; Jihong Kim; Sang Lyul Min,Papers,,pacs2002.txt
+2,2002,paper,Application-Supported Device Management for Energy and Performance,Taliver Heath; Eduardo Pinheiro; Ricardo Bianchini,Papers,,pacs2002.txt
+2,2002,paper,Energy-Efficient Server Clusters,E. N. Elnozahy; Michael Kistler; Ramakrishnan Rajamony,Papers,,pacs2002.txt
+2,2002,paper,Single Region vs. Multiple Regions: A Comparison of Different Compiler-Directed Dynamic Voltage Scheduling Approaches,Chung-Hsing Hsu; Ulrich Kremer,Papers,,pacs2002.txt
+3,2003,session,Organizers,,,,pacs2003.txt
+3,2003,talk,Organizing committee,Babak Falsafi (organizer); T. N. Vijaykumar (organizer),Organizers,,pacs2003.txt
+3,2003,session,Papers,,,,pacs2003.txt
+3,2003,paper,Runtime Biased Pointer Reuse Analysis and Its Application to Energy Efficiency,Yao Guo; Saurabh Chheda; Csaba Andras Moritz,Papers,,pacs2003.txt
+3,2003,paper,Inter- rogram Compilation for Disk Energy Reduction,Jerry Hom; Ulrich Kremer,Papers,,pacs2003.txt
+3,2003,paper,Energy Consumption in Mobile Devices: Why Future Systems Need Requirements-Aware Energy Scale-Down,Robert N. Mayo; Parthasarathy Ranganathan,Papers,,pacs2003.txt
+3,2003,paper,Efficient Scratchpad Allocation Algorithms for Energy Constrained Embedded Systems,Manish Verma; Lars Wehmeyer; Peter Marwedel,Papers,,pacs2003.txt
+3,2003,paper,Online Prediction of Battery Lifetime for Embedded and Mobile Devices,Ye Wen; Richard Wolski; Chandra Krintz,Papers,,pacs2003.txt
+3,2003,paper,Synchroscalar: Initial Lessons in Power-Aware Design of a Tile-Based Embedded Architecture,John Y. Oliver; Ravishankar Rao; Paul Sultana; Jedidiah R. Crandall; Erik Czernikowski; Leslie W. Jones IV; Dean Copsey; Diana Keen; Venkatesh Akella; Frederic T. Chong,Papers,,pacs2003.txt
+3,2003,paper,Heterogeneous Wireless Network Management,Wajahat Qadeer; Tajana Simunic Rosing; John Ankcorn; Venky Krishnan; Giovanni De Micheli,Papers,,pacs2003.txt
+3,2003,paper,"Look It Up or ""Do the Math"": An Energy, Area, and Timing Analysis of Instruction Reuse and Memoization",Daniel Citron; Dror G. Feitelson,Papers,,pacs2003.txt
+3,2003,paper,CPU Packing for Multiprocessor Power Reduction,Soraya Ghiasi; Wesley M. Felter,Papers,,pacs2003.txt
+3,2003,paper,Exploring the Potential of Architecture-Level Power Optimizations,John S. Seng; Dean M. Tullsen,Papers,,pacs2003.txt
+3,2003,paper,Coupled Power and Thermal Simulation with Active Cooling,Weiping Liao; Lei He,Papers,,pacs2003.txt
+3,2003,paper,The Synergy Between Power-Aware Memory Systems and Processor Voltage Scaling,Xiaobo Fan; Carla Schlatter Ellis; Alvin R. Lebeck,Papers,,pacs2003.txt
+3,2003,paper,Hot-and-Cold: Using Criticality in the Design of Energy-Efficient Caches,Rajeev Balasubramonian; Viji Srinivasan; Sandhya Dwarkadas; Alper Buyuktosunoglu,Papers,,pacs2003.txt
+3,2003,paper,PARROT: Power Awareness Through Selective Dynamically Optimized Traces,Roni Rosner; Yoav Almog; Micha Moffie; Naftali Schwartz; Avi Mendelson,Papers,,pacs2003.txt
+4,2004,session,Organizers,,,,pacs2004.txt
+4,2004,talk,Organizing committee,Babak Falsafi (organizer); T. N. Vijaykumar (organizer),Organizers,,pacs2004.txt
+4,2004,session,Papers,,,,pacs2004.txt
+4,2004,paper,An Optimized Front-End Physical Register File with Banking and Writeback Filtering,Miquel Pericàs; Rubén González; Adrián Cristal; Alexander V. Veidenbaum; Mateo Valero,Papers,,pacs2004.txt
+4,2004,paper,Reducing Delay and Power Consumption of the Wakeup Logic Through Instruction Packing and Tag Memoization,Joseph J. Sharkey; Dmitry Ponomarev; Kanad Ghose; Oguz Ergin,Papers,,pacs2004.txt
+4,2004,paper,Bit-Sliced Datapath for Energy-Efficient High Performance Microprocessors,Sumeet Kumar; Prateek Pujara; Aneesh Aggarwal,Papers,,pacs2004.txt
+4,2004,paper,Low-Overhead Core Swapping for Thermal Management,Eren Kursun; Glenn Reinman; Suleyman Sair; Anahita Shayesteh; Timothy Sherwood,Papers,,pacs2004.txt
+4,2004,paper,Software-Hardware Cooperative Power Management for Main Memory,Hai Huang; Kang G. Shin; Charles Lefurgy; Karthick Rajamani; Tom W. Keller; Eric Van Hensbergen; Freeman L. Rawson III,Papers,,pacs2004.txt
+4,2004,paper,Energy-Aware Data Prefetching for General-Purpose Programs,Yao Guo; Saurabh Chheda; Israel Koren; C. Mani Krishna; Csaba Andras Moritz,Papers,,pacs2004.txt
+4,2004,paper,Bus Power Estimation and Power-Efficient Bus Arbitration for System-on-a-Chip Embedded Systems,Ke Ning; David R. Kaeli,Papers,,pacs2004.txt
+4,2004,paper,Context-Independent Codes for Off-Chip Interconnects,Kartik Mohanram; Scott Rixner,Papers,,pacs2004.txt
+4,2004,paper,Dynamic Processor Throttling for Power Efficient Computations,Masaaki Kondo; Hiroshi Nakamura,Papers,,pacs2004.txt
+4,2004,paper,Effective Dynamic Voltage Scaling Through CPU-Boundedness Detection,Chung-Hsing Hsu; Wu-chun Feng,Papers,,pacs2004.txt
+4,2004,paper,Safe Overprovisioning: Using Power Limits to Increase Aggregate Throughput,Mark E. Femal; Vincent W. Freeh,Papers,,pacs2004.txt
+4,2004,paper,Power Consumption Breakdown on a Modern Laptop,Aqeel Mahesri; Vibhore Vardhan,Papers,,pacs2004.txt
